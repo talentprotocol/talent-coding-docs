@@ -22,7 +22,7 @@ Create a well-structured pull request with proper description, labels, and revie
 4. **Set up PR**
    - Create PR with descriptive title
    - Add appropriate labels (by default should be "talent-app", but ask user to confirm)
-   - Assign reviewers (by default assign to @simaonogueira101, but ask user to confirm)
+   - Assign reviewers (by default assign to @simaonogueira101 and @0xleal, but ask user to confirm)
    - Make me (@filmacedo) the Assignee
    - Link related issues
 
