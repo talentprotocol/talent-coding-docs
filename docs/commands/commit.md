@@ -27,6 +27,11 @@ You are tasked with creating git commits for the changes made during this sessio
    - Create commits with your planned messages
    - Show the result with `git log --oneline -n [number]`
 
+5. **Push/sync changes:**
+   - After committing, push the changes to the remote branch
+   - Use `git push` (or `git push -u origin <branch>` if the branch doesn't have an upstream)
+   - Confirm the push was successful
+
 ## Important:
 - **NEVER add co-author information or Claude attribution**
 - Commits should be authored solely by the user
