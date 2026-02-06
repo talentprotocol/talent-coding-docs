@@ -9,7 +9,7 @@ You are tasked with creating git commits for the changes made during this sessio
    - Run `git status` to see current changes
    - Run `git diff` to understand the modifications
    - Consider whether changes should be one commit or multiple logical commits
-   - Check if the user ran the following cursor command: /cleanup-ai-slop, and if not prompt him to do it first
+   - Check if the user ran the following cursor command: /cleanup-ai-slop, and if not prompt them to do it first
 
 2. **Plan your commit(s):**
    - Identify which files belong together
